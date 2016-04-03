@@ -17,7 +17,7 @@ Some of the unique elements of the Labyrinth include:
 
 This wiki will, with time, become populated with details surrounding the game and gameplay. For now, much of the pages will be devoted to lore and legend:
 
-[Monsters](/monsters)
+[[Monsters]]
 
 [Weapons and Items](/Weapons_and_Items)
 
