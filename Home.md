@@ -19,10 +19,10 @@ This wiki will, with time, become populated with details surrounding the game an
 
 [[Monsters]]
 
-[Weapons and Items](/Weapons_and_Items)
+[[Weapons and Items]]
 
-[Races](/Races)
+[[Races]]
 
-[Nations](/Nations)
+[[Nations]]
 
-[Timeline](/Timeline)
+[[Timeline]]
